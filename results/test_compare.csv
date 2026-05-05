@@ -1,0 +1,16 @@
+category,node_count,fault_tolerance,payload_bytes,scheme_a,scheme_b,metric,value
+consensus,4,1,1024,H-FIN-Meta,PBFT-Baseline,message_count_reduction,0.6071
+consensus,4,1,1024,H-FIN-Meta,PBFT-Baseline,message_bytes_reduction,0.3299
+consensus,4,1,4096,H-FIN-Meta,PBFT-Baseline,message_count_reduction,0.6071
+consensus,4,1,4096,H-FIN-Meta,PBFT-Baseline,message_bytes_reduction,0.1340
+consensus,7,2,1024,H-FIN-Meta,PBFT-Baseline,message_count_reduction,0.7802
+consensus,7,2,1024,H-FIN-Meta,PBFT-Baseline,message_bytes_reduction,0.5216
+consensus,7,2,4096,H-FIN-Meta,PBFT-Baseline,message_count_reduction,0.7802
+consensus,7,2,4096,H-FIN-Meta,PBFT-Baseline,message_bytes_reduction,0.2507
+consensus,10,3,1024,H-FIN-Meta,PBFT-Baseline,message_count_reduction,0.8474
+consensus,10,3,1024,H-FIN-Meta,PBFT-Baseline,message_bytes_reduction,0.6269
+consensus,10,3,4096,H-FIN-Meta,PBFT-Baseline,message_count_reduction,0.8474
+consensus,10,3,4096,H-FIN-Meta,PBFT-Baseline,message_bytes_reduction,0.3383
+storage,10,3,104857600,"RS(6,4)",3-Replica,storage_overhead_reduction,0.4444
+storage,10,3,1073741824,"RS(6,4)",3-Replica,storage_overhead_reduction,0.4444
+storage,10,3,5368709120,"RS(6,4)",3-Replica,storage_overhead_reduction,0.4444

@@ -1,0 +1,2 @@
+node_count,fault_tolerance,file_size_mb,write_MBps,read_MBps,restored_ok,rs_overhead_ratio,replica_overhead_ratio,storage_saving_vs_3replica
+7,2,2,0.7049,1.2533,True,1.6667,3.0000,0.4444

@@ -1,0 +1,2 @@
+node_count,fault_tolerance,requests,payload_bytes,batch_size,throughput_tps,avg_latency_ms,p95_latency_ms,observed_message_count,observed_message_bytes,hfin_modeled_message_count,hfin_modeled_message_bytes,pbft_modeled_message_count,pbft_modeled_message_bytes,message_count_reduction_vs_pbft,message_bytes_reduction_vs_pbft
+4,1,20,1024,1,617.3896,1.6197,1.7918,11.00,10846.95,11,4224,28,6304,0.6071,0.3299
